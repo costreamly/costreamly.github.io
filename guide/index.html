@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to use CoStreamly | Android, Windows and TV</title>
+<meta name="description" content="Install CoStreamly on Android or Windows, start a Watchparty, call your friends and use your phone as the remote.">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/style.css?v=3">
+</head>
+<body>
+<header><a class="brand" href="/"><img src="/icon.png" alt="" width="36" height="36">CoStreamly</a></header>
+<main>
+<article class="guide">
+<h1>How to use CoStreamly</h1>
+<p>Pick your device to install the app, then follow the steps for your first Watchparty. They are the same on every device.</p>
+<nav class="jump" aria-label="On this page">
+<a href="#android">Android</a><a href="#windows-pc">Windows</a><a href="#tv">TV</a><a href="#apple">iPhone and Mac</a><a href="#first-party">First Watchparty</a><a href="#calls">Calls</a><a href="#remote">Phone as remote</a><a href="#plans">Plans</a><a href="#problems">Fix a problem</a>
+</nav>
+
+<section id="android">
+<h2>Android phone or tablet</h2>
+<ol>
+<li><a href="https://github.com/costreamly/costreamly/releases/latest/download/CoStreamly.apk">Download CoStreamly for Android</a>.</li>
+<li>Open the downloaded file. If your phone asks, allow installing from your browser.</li>
+<li>Tap Install, then open CoStreamly.</li>
+<li>Create an account with your email address, or continue with Google.</li>
+</ol>
+</section>
+
+<section id="windows-pc">
+<h2>Windows laptop or PC</h2>
+<ol>
+<li><a id="windows" href="https://github.com/costreamly/costreamly/releases/latest">Download CoStreamly for Windows</a>.</li>
+<li>Open the downloaded file. If a blue “Windows protected your PC” box appears, choose More info, then Run anyway.</li>
+<li>Follow the installer, then open CoStreamly.</li>
+<li>Create an account with your email address, or continue with Google.</li>
+</ol>
+</section>
+
+<section id="tv">
+<h2>TV <span class="tag">Coming soon</span></h2>
+<p>CoStreamly TV is a separate app for Android TV, Google TV and Fire TV devices that run Android apps. We are testing it now, and the download will appear here when it is ready. Samsung and LG TVs cannot run it.</p>
+<p>Until then, you can connect a Windows laptop to your TV with an HDMI cable and use your phone as the remote.</p>
+</section>
+
+<section id="apple">
+<h2>iPhone, iPad and Mac</h2>
+<p>There is no CoStreamly app for Apple devices yet.</p>
+</section>
+
+<section id="first-party">
+<h2>Your first Watchparty</h2>
+<ol>
+<li><strong>Create a room.</strong> Under Start a Watchparty, choose Cozy Duo for two people or Group Party for more, then Create room.</li>
+<li><strong>Invite your friends.</strong> Use the invite button at the top of the room, or tell them the room code. It looks like CS-8492.</li>
+<li><strong>They join.</strong> Each friend installs CoStreamly, signs in and types the code under Join with a code.</li>
+<li><strong>Pick something to watch.</strong> The person who made the room is the host. The host chooses a site such as YouTube, or plays a link or a video file.</li>
+<li><strong>Press play.</strong> When the host plays, pauses or skips, everyone follows.</li>
+</ol>
+<p>On paid sites, each person signs in with their own account, and <a href="#problems">some titles may not play</a>. With a video file, each person needs their own copy of it.</p>
+</section>
+
+<section id="calls">
+<h2>Talk and see each other</h2>
+<ul>
+<li>Choose Video call, or Join voice to talk without your camera. Up to six people can be in the call.</li>
+<li>You can see friends who have their camera on without joining the call yourself.</li>
+<li>Auto-Duck turns the film down while someone talks.</li>
+<li>Full screen shows only the film and the faces. New messages pop up for a moment.</li>
+<li>Leave takes you out of the room and turns off your camera and microphone.</li>
+</ul>
+</section>
+
+<section id="remote">
+<h2>Use your phone as the remote</h2>
+<ol>
+<li>Open the room on your Windows laptop.</li>
+<li>Open the same room on your Android phone, signed in to the same account.</li>
+<li>On the phone, choose Switch to Remote Control Mode.</li>
+</ol>
+<p>The host can then play, pause and skip from the phone. Everyone can change their own volume, react and chat.</p>
+</section>
+
+<section id="plans">
+<h2>Free trial and plans</h2>
+<p>Your first 24 hours are free and need no card. After that, choose a plan in the app.</p>
+<ul>
+<li><strong>India:</strong> pay by UPI, then type the payment’s UTR number in the app.</li>
+<li><strong>Other countries:</strong> pay with PayPal, then type the transaction ID in the app.</li>
+</ul>
+<p>We check each payment by hand, so your plan starts once it is approved. Plans do not renew by themselves.</p>
+</section>
+
+<section id="problems">
+<h2>Fix a problem</h2>
+<h3>The room code does not work</h3>
+<p>Check the code with your host. Codes never contain 0, 1, O or I, and they stop working when the host ends the room.</p>
+<h3>A paid film does not play</h3>
+<p>The Windows app cannot play protected films, so most paid titles on sites such as Netflix and Prime Video will not start there. YouTube and your own video files work. On Android, sign in to the site with your own account first. Some sites still limit which apps can play their films.</p>
+<h3>My camera or microphone does not work</h3>
+<p>Allow CoStreamly to use them in your phone or computer settings, then join the call again.</p>
+<h3>How do I update?</h3>
+<p>Choose Update now when the app offers it, or open Settings and choose Check for updates.</p>
+<h3>Something else</h3>
+<p>Write to <a href="mailto:costreamly.help@gmail.com">costreamly.help@gmail.com</a> and say which device you use.</p>
+</section>
+</article>
+</main>
+<footer><a href="/">Home</a><a href="/guide/">How to use</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="mailto:costreamly.help@gmail.com">Help</a></footer>
+<script>
+fetch('https://api.github.com/repos/costreamly/costreamly/releases/latest')
+  .then((r) => r.json())
+  .then((release) => {
+    const setup = release.assets.find((a) => /^CoStreamly-Setup-[\d.]+\.exe$/.test(a.name));
+    if (setup) document.getElementById('windows').href = setup.browser_download_url;
+  })
+  .catch(() => {});
+</script>
+</body>
+</html>

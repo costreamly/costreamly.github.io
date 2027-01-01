@@ -25,3 +25,18 @@ article h1 { font-size: clamp(28px, 5vw, 38px); margin-bottom: 6px; }
 article h2 { margin-top: 30px; }
 .date { color: #b8bfd4; font-size: 15px; }
 footer { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 15px; border-top: 1px solid rgba(255, 255, 255, .14); }
+.more { margin-top: 18px; }
+.jump { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 8px; }
+.jump a { padding: 8px 16px; border-radius: 999px; font-size: 15px; font-weight: 600; text-decoration: none; color: #f8fafc; border: 1px solid rgba(255, 255, 255, .22); background: rgba(255, 255, 255, .07); }
+.jump a:hover { background: rgba(255, 255, 255, .15); }
+.guide section { padding: 30px 0; scroll-margin-top: 12px; }
+.guide section + section { border-top: 1px solid rgba(255, 255, 255, .12); }
+.guide h2 { margin: 0 0 12px; font-size: 25px; }
+.guide h3 { margin: 20px 0 4px; font-size: 18px; }
+.guide section p + p, .guide ol + p, .guide ul + p { margin-top: 12px; }
+.guide ol, .guide ul { margin: 0; padding-left: 26px; color: #c6ccde; max-width: 68ch; }
+.guide p + ul { margin-top: 12px; }
+.guide li { padding-left: 6px; margin: 9px 0; }
+.guide li::marker { color: #a9a4ff; font-weight: 700; }
+.guide strong { color: #f8fafc; }
+.tag { display: inline-block; margin-left: 8px; padding: 3px 12px; border-radius: 999px; font-size: 14px; font-weight: 700; vertical-align: middle; color: #ffc98a; border: 1px solid rgba(255, 201, 138, .5); }
