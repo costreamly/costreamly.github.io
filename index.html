@@ -14,7 +14,13 @@
 <section class="hero">
 <h1>Watch together, in sync</h1>
 <p>CoStreamly is an app for watching films and shows with friends who are somewhere else. Everyone opens the video on their own device, and CoStreamly keeps it in step while you chat, talk and see each other.</p>
-<p class="soon">Coming soon for Android and Windows</p>
+<div class="downloads">
+<a class="button" href="https://github.com/costreamly/costreamly/releases/latest/download/CoStreamly.apk">Download for Android</a>
+<a class="button" id="windows" href="https://github.com/costreamly/costreamly/releases/latest">Download for Windows</a>
+</div>
+<p class="soon">Your first 24 hours are free. No card needed.</p>
+<p class="hint"><strong>Android:</strong> open the downloaded file and, if your phone asks, allow installing from your browser.<br>
+<strong>Windows:</strong> if a blue “Windows protected your PC” box appears, choose More info, then Run anyway.</p>
 </section>
 <ul class="features">
 <li><h2>Play in step</h2><p>When one person plays, pauses or skips, everyone in the room follows.</p></li>
@@ -30,5 +36,14 @@
 </section>
 </main>
 <footer><a href="/">Home</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="mailto:costreamly.help@gmail.com">Help</a></footer>
+<script>
+fetch('https://api.github.com/repos/costreamly/costreamly/releases/latest')
+  .then((r) => r.json())
+  .then((release) => {
+    const setup = release.assets.find((a) => /^CoStreamly-Setup-[\d.]+\.exe$/.test(a.name));
+    if (setup) document.getElementById('windows').href = setup.browser_download_url;
+  })
+  .catch(() => {});
+</script>
 </body>
 </html>
