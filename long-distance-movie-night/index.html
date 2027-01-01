@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long-Distance Movie Night for Couples | CoStreamly</title>
+<meta name="description" content="Plan a movie night for two when you live apart. A private room keeps your video in sync while you talk face to face. See how to set it up in minutes.">
+<link rel="canonical" href="https://costreamly.github.io/long-distance-movie-night/">
+<meta name="theme-color" content="#070914">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CoStreamly">
+<meta property="og:title" content="Long-Distance Movie Night for Couples | CoStreamly">
+<meta property="og:description" content="Plan a movie night for two when you live apart. A private room keeps your video in sync while you talk face to face. See how to set it up in minutes.">
+<meta property="og:url" content="https://costreamly.github.io/long-distance-movie-night/">
+<meta property="og:image" content="https://costreamly.github.io/img/costreamly-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CoStreamly, the watch party app for Android and Windows">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CoStreamly", "item": "https://costreamly.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Long-Distance Movie Night for Couples", "item": "https://costreamly.github.io/long-distance-movie-night/"}]}]}</script>
+</head>
+<body>
+<header><a class="brand" href="/"><img src="/icon-72.png" alt="" width="36" height="36">CoStreamly</a></header>
+<main>
+<article class="guide">
+<h1>How to have a long-distance movie night</h1>
+<p>Living in different cities does not have to end film night. Cozy Duo is a CoStreamly room for just two people, where the video plays in step and you can see each other while you watch.</p>
+<div class="downloads">
+<a class="button" href="https://github.com/costreamly/costreamly/releases/latest/download/CoStreamly.apk">Download for Android</a>
+<a class="button windows" href="https://github.com/costreamly/costreamly/releases/latest">Download for Windows</a>
+</div>
+<p class="soon">Your first 24 hours are free. No card needed.</p>
+<section>
+<h2>Set up your evening</h2>
+<ol>
+<li><strong>Agree on a time.</strong> If you live in different time zones, write down both times.</li>
+<li><strong>Get ready early.</strong> Both of you install CoStreamly and sign in before the evening starts.</li>
+<li><strong>Make the room.</strong> One person chooses Cozy Duo, then Create room, and sends the code.</li>
+<li><strong>Start a video call.</strong> Choose Video call in the room, so your faces stay beside the film.</li>
+<li><strong>Press play.</strong> Pause for snacks and the film pauses for both of you.</li>
+</ol>
+</section>
+<section>
+<h2>Made for two</h2>
+<ul>
+<li><strong>Private:</strong> a Cozy Duo room holds two people and no more.</li>
+<li><strong>Watch streak:</strong> the room counts the days in a row you have watched together.</li>
+<li><strong>Heartbeat:</strong> send a small heartbeat when you want to say “I’m here” without talking over the film.</li>
+<li><strong>Pick up later:</strong> if one of you falls asleep, the host can resume from the same minute another day.</li>
+</ul>
+</section>
+<section>
+<h2>What to watch</h2>
+<p>YouTube works well on both Android and Windows. If you both have a copy of the same video file, you can each open it and watch in step.</p>
+<p>For paid sites, each of you needs your own account. Most paid films do not start in the Windows app, and some do not play on Android, so test your film before the evening.</p>
+</section>
+<section>
+<h2>Watch on the laptop, control it from your phone</h2>
+<img class="shot small" src="/img/costreamly-phone-remote.webp" width="510" height="524" loading="lazy" alt="CoStreamly Remote Control Mode on a phone, with play, pause and 10-second skip buttons">
+<p>Open the same room on your laptop and your phone with the same account. The phone becomes the remote, so you can pause without getting up. <a href="/guide/#remote">See how to set it up</a>.</p>
+</section>
+</article>
+</main>
+<footer><a href="/">Home</a><a href="/guide/">How to use</a><a href="/watch-youtube-together/">Watch YouTube together</a><a href="/long-distance-movie-night/">Long-distance movie night</a><a href="/watch-reels-together/">Watch Reels together</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="mailto:costreamly.help@gmail.com">Help</a></footer>
+<script>
+fetch('https://api.github.com/repos/costreamly/costreamly/releases/latest')
+  .then((r) => r.json())
+  .then((release) => {
+    const setup = release.assets.find((a) => /^CoStreamly-Setup-[\d.]+\.exe$/.test(a.name));
+    if (setup) document.querySelectorAll('.windows').forEach((a) => { a.href = setup.browser_download_url; });
+  })
+  .catch(() => {});
+</script>
+</body>
+</html>

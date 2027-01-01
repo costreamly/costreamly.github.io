@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watch Instagram Reels Together in Sync | CoStreamly</title>
+<meta name="description" content="Scroll Instagram Reels and let your friends see each one with you, in sync, while you chat or video call. Guests do not need an Instagram account.">
+<link rel="canonical" href="https://costreamly.github.io/watch-reels-together/">
+<meta name="theme-color" content="#070914">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CoStreamly">
+<meta property="og:title" content="Watch Instagram Reels Together in Sync | CoStreamly">
+<meta property="og:description" content="Scroll Instagram Reels and let your friends see each one with you, in sync, while you chat or video call. Guests do not need an Instagram account.">
+<meta property="og:url" content="https://costreamly.github.io/watch-reels-together/">
+<meta property="og:image" content="https://costreamly.github.io/img/costreamly-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CoStreamly, the watch party app for Android and Windows">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CoStreamly", "item": "https://costreamly.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Watch Instagram Reels Together in Sync", "item": "https://costreamly.github.io/watch-reels-together/"}]}]}</script>
+</head>
+<body>
+<header><a class="brand" href="/"><img src="/icon-72.png" alt="" width="36" height="36">CoStreamly</a></header>
+<main>
+<article class="guide">
+<h1>How to watch Instagram Reels together</h1>
+<p>Instead of sending reels one by one, scroll them together. In a CoStreamly room, the host scrolls Instagram and each public reel they stop on opens for everyone.</p>
+<div class="downloads">
+<a class="button" href="https://github.com/costreamly/costreamly/releases/latest/download/CoStreamly.apk">Download for Android</a>
+<a class="button windows" href="https://github.com/costreamly/costreamly/releases/latest">Download for Windows</a>
+</div>
+<p class="soon">Your first 24 hours are free. No card needed.</p>
+<section>
+<h2>How it works</h2>
+<ol>
+<li>Install CoStreamly on Android or Windows, sign in and create a room.</li>
+<li>Share the room code with your friends.</li>
+<li>Choose Instagram Reels in the room and sign in to your own Instagram account.</li>
+<li>Scroll as you normally would. When you stop on a public reel, your friends see it too.</li>
+</ol>
+</section>
+<section>
+<h2>Good to know before you scroll</h2>
+<ul>
+<li>Your friends do not need an Instagram account.</li>
+<li>Only public reels can be shared. Reels from private accounts do not open for others.</li>
+<li>Everyone sees each public reel you stop on, so scroll past anything you would rather keep to yourself.</li>
+</ul>
+</section>
+<section>
+<h2>React in real time</h2>
+<p>Send reactions, chat, or start a voice or video call with up to six people. Seeing your friends laugh is the best part.</p>
+<p>Want something longer? Here is how to <a href="/watch-youtube-together/">watch YouTube together</a>.</p>
+</section>
+</article>
+</main>
+<footer><a href="/">Home</a><a href="/guide/">How to use</a><a href="/watch-youtube-together/">Watch YouTube together</a><a href="/long-distance-movie-night/">Long-distance movie night</a><a href="/watch-reels-together/">Watch Reels together</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="mailto:costreamly.help@gmail.com">Help</a></footer>
+<script>
+fetch('https://api.github.com/repos/costreamly/costreamly/releases/latest')
+  .then((r) => r.json())
+  .then((release) => {
+    const setup = release.assets.find((a) => /^CoStreamly-Setup-[\d.]+\.exe$/.test(a.name));
+    if (setup) document.querySelectorAll('.windows').forEach((a) => { a.href = setup.browser_download_url; });
+  })
+  .catch(() => {});
+</script>
+</body>
+</html>

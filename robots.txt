@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://costreamly.github.io/sitemap.xml

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Watch YouTube Together With Friends | CoStreamly</title>
+<meta name="description" content="Watch YouTube together in sync, even in different cities. Make a room, share a short code and talk on a video call while the video plays. Steps inside.">
+<link rel="canonical" href="https://costreamly.github.io/watch-youtube-together/">
+<meta name="theme-color" content="#070914">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CoStreamly">
+<meta property="og:title" content="How to Watch YouTube Together With Friends | CoStreamly">
+<meta property="og:description" content="Watch YouTube together in sync, even in different cities. Make a room, share a short code and talk on a video call while the video plays. Steps inside.">
+<meta property="og:url" content="https://costreamly.github.io/watch-youtube-together/">
+<meta property="og:image" content="https://costreamly.github.io/img/costreamly-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CoStreamly, the watch party app for Android and Windows">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css?v=4">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CoStreamly", "item": "https://costreamly.github.io/"}, {"@type": "ListItem", "position": 2, "name": "How to Watch YouTube Together With Friends", "item": "https://costreamly.github.io/watch-youtube-together/"}]}]}</script>
+</head>
+<body>
+<header><a class="brand" href="/"><img src="/icon-72.png" alt="" width="36" height="36">CoStreamly</a></header>
+<main>
+<article class="guide">
+<h1>How to watch YouTube together with friends</h1>
+<p>Sending a link and counting “3, 2, 1, play” never quite works. In a CoStreamly room, one person presses play and the video plays for everyone, wherever they are.</p>
+<div class="downloads">
+<a class="button" href="https://github.com/costreamly/costreamly/releases/latest/download/CoStreamly.apk">Download for Android</a>
+<a class="button windows" href="https://github.com/costreamly/costreamly/releases/latest">Download for Windows</a>
+</div>
+<p class="soon">Your first 24 hours are free. No card needed.</p>
+<section>
+<h2>Start in five steps</h2>
+<ol>
+<li>Install CoStreamly on Android or Windows and sign in. Your friends do the same.</li>
+<li>Choose Group Party, or Cozy Duo for two people, then Create room.</li>
+<li>Send your friends the room code. It looks like CS-8492.</li>
+<li>Choose YouTube in the room, then find a video.</li>
+<li>Press play. The video opens for your friends and stays in step with yours.</li>
+</ol>
+</section>
+<section>
+<h2>What stays in sync</h2>
+<p>Play, pause and skipping all follow the host. If someone’s internet is slow and they fall behind, CoStreamly brings them back to the same moment.</p>
+<p>YouTube may show ads to each person at different times, so give everyone a moment to catch up after one.</p>
+</section>
+<section>
+<h2>Talk while you watch</h2>
+<p>Start a voice or video call with up to six people without leaving the room. The video gets quieter when someone talks, so you do not miss what they say. You can also chat and send reactions.</p>
+</section>
+<section>
+<h2>Plan what comes next</h2>
+<p>Anyone in the room can add links to the shared watchlist, and the host plays them when you are ready. That makes it easy to line up music videos or the next part of a series.</p>
+<p><a href="/guide/">Read the full guide</a>, or see how to plan a <a href="/long-distance-movie-night/">long-distance movie night</a>.</p>
+</section>
+</article>
+</main>
+<footer><a href="/">Home</a><a href="/guide/">How to use</a><a href="/watch-youtube-together/">Watch YouTube together</a><a href="/long-distance-movie-night/">Long-distance movie night</a><a href="/watch-reels-together/">Watch Reels together</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="mailto:costreamly.help@gmail.com">Help</a></footer>
+<script>
+fetch('https://api.github.com/repos/costreamly/costreamly/releases/latest')
+  .then((r) => r.json())
+  .then((release) => {
+    const setup = release.assets.find((a) => /^CoStreamly-Setup-[\d.]+\.exe$/.test(a.name));
+    if (setup) document.querySelectorAll('.windows').forEach((a) => { a.href = setup.browser_download_url; });
+  })
+  .catch(() => {});
+</script>
+</body>
+</html>
